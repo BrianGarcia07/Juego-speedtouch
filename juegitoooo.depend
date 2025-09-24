@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1491400450 source:c:\users\brian\onedrive\escritorio\programacion\juegitoooo\gotoxy.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+
+1749363823 source:c:\users\brian\onedrive\escritorio\programacion\juegitoooo\main.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"gotoxy.h"
+
+1491399896 c:\users\brian\onedrive\escritorio\programacion\juegitoooo\gotoxy.h
+
